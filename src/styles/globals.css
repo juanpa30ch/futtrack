@@ -1,0 +1,61 @@
+/* ── Global dark-theme polish for FutTrack ── */
+
+/* Prevent white flash on page load */
+html {
+  background-color: #04111F;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(230, 57, 70, 0.35);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(230, 57, 70, 0.6);
+}
+
+/* Text selection */
+::selection {
+  background-color: rgba(230, 57, 70, 0.35);
+  color: #ffffff;
+}
+
+/* Override browser autofill yellow background */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-text-fill-color: rgba(255, 255, 255, 0.92);
+  -webkit-box-shadow: 0 0 0 1000px #0d1f35 inset;
+  box-shadow: 0 0 0 1000px #0d1f35 inset;
+  caret-color: #E63946;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Smooth focus ring on interactive elements */
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: rgba(230, 57, 70, 0.5) !important;
+  box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.12) !important;
+}
+
+/* Prevent tap highlight on mobile */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Smooth page transitions */
+#root {
+  min-height: 100dvh;
+  background-color: #04111F;
+}
